@@ -1,3 +1,9 @@
-[submodule "tests/ruby-c-extension-examples"]
-	path = tests/ruby-c-extension-examples
+[submodule "third_party/ruby-c-extension-examples"]
+	path = third_party/ruby-c-extension-examples
 	url = https://github.com/SketchUp/ruby-c-extension-examples
+[submodule "third_party/ruby-api-stubs"]
+	path = third_party/ruby-api-stubs
+	url = https://github.com/SketchUp/ruby-api-stubs.git
+[submodule "third_party/doctest"]
+	path = third_party/doctest
+	url = https://github.com/doctest/doctest.git
