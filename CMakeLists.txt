@@ -11,3 +11,5 @@ if(NOT WIN32 AND NOT APPLE)
 endif()
 
 enable_testing()
+
+add_subdirectory(tests)
