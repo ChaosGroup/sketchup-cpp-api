@@ -20,6 +20,24 @@ A C++20 header-only, type-safe wrapper around the SketchUp Ruby API, for writing
 
 Windows (MSVC) and macOS only.
 
+Only arm64 Ruby 3.4 libraries are available on macOS, so SketchUp 2027 targets are skipped on x86_64.
+
+## Usage
+
+```sh
+cmake -B build
+cmake --install build --prefix /path/to/SketchUpCppAPI
+```
+
+```cmake
+find_package(SketchUpCppAPI 2 REQUIRED)            # or: COMPONENTS 2026 2027
+
+add_library(my_extension MODULE my_extension.cpp)
+target_link_libraries(my_extension PRIVATE SketchUpCppAPI::2026)
+```
+
+Each `SketchUpCppAPI::<version>` target sets `SKETCHUP_VERSION`, C++20, and the matching Ruby headers and library. `SketchUpCppAPI_AVAILABLE_VERSIONS` lists the targets available on the current platform.
+
 ## Building
 
 Requires CMake 3.30+.
