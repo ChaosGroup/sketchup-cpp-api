@@ -15,9 +15,3 @@ SortUsingDeclarations: false
 NamespaceIndentation: All
 InsertBraces: true
 InsertNewlineAtEOF: true
-WhitespaceSensitiveMacros:
-  - DEFINE_WRAPPED_METHOD
-  - DEFINE_WRAPPED_METHOD_0
-  - IMPLEMENT_WRAPPED_METHOD
-  - IMPLEMENT_WRAPPED_METHOD_0
-  - INIT_HANDLER_FOR_EVENT
