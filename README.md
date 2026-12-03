@@ -30,7 +30,7 @@ cmake --install build --prefix /path/to/SketchUpCppAPI
 ```
 
 ```cmake
-find_package(SketchUpCppAPI 2 REQUIRED)            # or: COMPONENTS 2026 2027
+find_package(SketchUpCppAPI REQUIRED)              # or: COMPONENTS 2026 2027
 
 add_library(my_extension MODULE my_extension.cpp)
 target_link_libraries(my_extension PRIVATE SketchUpCppAPI::2026)

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.30)
 project(SketchUpCppAPIConsumer LANGUAGES CXX)
 
-find_package(SketchUpCppAPI 2 REQUIRED)
+find_package(SketchUpCppAPI REQUIRED)
 
 if(NOT SketchUpCppAPI_AVAILABLE_VERSIONS)
 	message(FATAL_ERROR "SketchUpCppAPI exposes no versions")
@@ -22,4 +22,4 @@ foreach(VERSION ${SketchUpCppAPI_AVAILABLE_VERSIONS})
 endforeach()
 
 # COMPONENTS selects specific versions.
-find_package(SketchUpCppAPI 2 REQUIRED COMPONENTS 2026)
+find_package(SketchUpCppAPI REQUIRED COMPONENTS 2026)
